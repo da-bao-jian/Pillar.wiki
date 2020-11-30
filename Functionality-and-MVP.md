@@ -1,6 +1,6 @@
 ## MVPS 
 1. Splash page allowing existing users to login and new users to register
-2. Front and backend auth preventing none registered users from posting new chats
+2. Front and backend auth preventing non-registered users from posting new chats
 3. App hosted on Heroku
 4. Mutiple chat channels arranged vertically as columns
 5. Add and remove columns
