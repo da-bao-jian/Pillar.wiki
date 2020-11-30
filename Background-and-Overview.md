@@ -1,1 +1,1 @@
-Welcome to the Pillar wiki!
+Pillar is a web-based chat platform for busy people and teams.  Pillar presents conversations in vertical columns allowing you to stay involved with multiple conversations at the same time.  No more constantly clicking between channels to stay current on multiple conversations.  No more missing important announcements because you're buried in red dots.
